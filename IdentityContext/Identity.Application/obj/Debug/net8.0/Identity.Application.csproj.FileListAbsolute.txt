@@ -1,0 +1,11 @@
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/IdentityContext/Identity.Application/bin/Debug/net8.0/Identity.Application.deps.json
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/IdentityContext/Identity.Application/bin/Debug/net8.0/Identity.Application.dll
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/IdentityContext/Identity.Application/bin/Debug/net8.0/Identity.Application.pdb
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/IdentityContext/Identity.Application/obj/Debug/net8.0/Identity.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/IdentityContext/Identity.Application/obj/Debug/net8.0/Identity.Application.AssemblyInfoInputs.cache
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/IdentityContext/Identity.Application/obj/Debug/net8.0/Identity.Application.AssemblyInfo.cs
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/IdentityContext/Identity.Application/obj/Debug/net8.0/Identity.Application.csproj.CoreCompileInputs.cache
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/IdentityContext/Identity.Application/obj/Debug/net8.0/Identity.Application.dll
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/IdentityContext/Identity.Application/obj/Debug/net8.0/refint/Identity.Application.dll
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/IdentityContext/Identity.Application/obj/Debug/net8.0/Identity.Application.pdb
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/IdentityContext/Identity.Application/obj/Debug/net8.0/ref/Identity.Application.dll

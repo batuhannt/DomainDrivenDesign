@@ -1,0 +1,14 @@
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/Tests/Run/bin/Debug/net8.0/Run
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/Tests/Run/bin/Debug/net8.0/Run.deps.json
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/Tests/Run/bin/Debug/net8.0/Run.runtimeconfig.json
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/Tests/Run/bin/Debug/net8.0/Run.dll
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/Tests/Run/bin/Debug/net8.0/Run.pdb
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/Tests/Run/obj/Debug/net8.0/Run.GeneratedMSBuildEditorConfig.editorconfig
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/Tests/Run/obj/Debug/net8.0/Run.AssemblyInfoInputs.cache
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/Tests/Run/obj/Debug/net8.0/Run.AssemblyInfo.cs
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/Tests/Run/obj/Debug/net8.0/Run.csproj.CoreCompileInputs.cache
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/Tests/Run/obj/Debug/net8.0/Run.dll
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/Tests/Run/obj/Debug/net8.0/refint/Run.dll
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/Tests/Run/obj/Debug/net8.0/Run.pdb
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/Tests/Run/obj/Debug/net8.0/Run.genruntimeconfig.cache
+/Users/batuhantorun/codes/dotnet/ECommerce_Structure/Tests/Run/obj/Debug/net8.0/ref/Run.dll
